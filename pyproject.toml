@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "microbe"
+version = "0.1.0"
+description = "初中生物：微生物知识工具（细菌/真菌/病毒）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "eastyou" }]
+keywords = ["python", "education", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Natural Language :: Chinese (Simplified)",
+]
+
+[project.scripts]
+microbe = "microbe.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/eastyou/microbe"
+Source = "https://github.com/eastyou/microbe"
+
+[tool.setuptools]
+packages = ["microbe"]
